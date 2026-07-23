@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Analytics dashboard illustration</title>
+<desc id="desc">A local SVG visual showing pipeline health, data quality, volume, and analytics trends.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#10243e"/><stop offset="1" stop-color="#173d69"/></linearGradient>
+  <linearGradient id="line" x1="0" x2="1"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+</defs>
+<rect width="900" height="560" rx="28" fill="#f8fbff"/>
+<rect x="24" y="24" width="852" height="512" rx="22" fill="url(#bg)"/>
+<circle cx="58" cy="58" r="7" fill="#60a5fa"/><circle cx="80" cy="58" r="7" fill="#2dd4bf"/><circle cx="102" cy="58" r="7" fill="#f8fafc" opacity=".45"/>
+<text x="50" y="105" fill="#fff" font-family="Arial, sans-serif" font-size="27" font-weight="700">Data Platform Overview</text>
+<text x="50" y="131" fill="#b9cbe1" font-family="Arial, sans-serif" font-size="14">Trusted data products · production health · business consumption</text>
+<g transform="translate(50 162)">
+  <rect width="185" height="105" rx="16" fill="#fff" opacity=".08" stroke="#fff" stroke-opacity=".14"/>
+  <text x="18" y="30" fill="#b9cbe1" font-family="Arial" font-size="12">DAILY VOLUME</text><text x="18" y="70" fill="#fff" font-family="Arial" font-size="31" font-weight="700">1.0 TB+</text><text x="18" y="91" fill="#6ee7d8" font-family="Arial" font-size="12">predictable ingestion</text>
+</g>
+<g transform="translate(253 162)">
+  <rect width="185" height="105" rx="16" fill="#fff" opacity=".08" stroke="#fff" stroke-opacity=".14"/>
+  <text x="18" y="30" fill="#b9cbe1" font-family="Arial" font-size="12">QUALITY CONTROLS</text><text x="18" y="70" fill="#fff" font-family="Arial" font-size="31" font-weight="700">Active</text><text x="18" y="91" fill="#93c5fd" font-family="Arial" font-size="12">schema · freshness · reconcile</text>
+</g>
+<g transform="translate(456 162)">
+  <rect width="185" height="105" rx="16" fill="#fff" opacity=".08" stroke="#fff" stroke-opacity=".14"/>
+  <text x="18" y="30" fill="#b9cbe1" font-family="Arial" font-size="12">INCIDENT TREND</text><text x="18" y="70" fill="#fff" font-family="Arial" font-size="31" font-weight="700">−35%</text><text x="18" y="91" fill="#6ee7d8" font-family="Arial" font-size="12">recurring production issues</text>
+</g>
+<g transform="translate(659 162)">
+  <rect width="167" height="105" rx="16" fill="#fff" opacity=".08" stroke="#fff" stroke-opacity=".14"/>
+  <text x="18" y="30" fill="#b9cbe1" font-family="Arial" font-size="12">CONSUMERS</text><text x="18" y="70" fill="#fff" font-family="Arial" font-size="28" font-weight="700">BI + DS</text><text x="18" y="91" fill="#93c5fd" font-family="Arial" font-size="12">shared business logic</text>
+</g>
+<rect x="50" y="291" width="510" height="205" rx="18" fill="#fff" opacity=".07" stroke="#fff" stroke-opacity=".14"/>
+<text x="72" y="324" fill="#b9cbe1" font-family="Arial" font-size="12">PIPELINE THROUGHPUT</text>
+<path d="M78 446 C130 414 156 430 204 390 S294 410 338 359 S423 374 476 320 S520 328 534 314" fill="none" stroke="url(#line)" stroke-width="7" stroke-linecap="round"/>
+<path d="M78 460H534M78 416H534M78 372H534M78 328H534" stroke="#fff" stroke-opacity=".09"/>
+<g transform="translate(580 291)">
+  <rect width="246" height="205" rx="18" fill="#fff" opacity=".07" stroke="#fff" stroke-opacity=".14"/>
+  <text x="20" y="33" fill="#b9cbe1" font-family="Arial" font-size="12">DATA PRODUCT STATUS</text>
+  <circle cx="68" cy="105" r="48" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="15"/>
+  <path d="M68 57a48 48 0 1 1-39 20" fill="none" stroke="#2dd4bf" stroke-width="15" stroke-linecap="round"/>
+  <text x="50" y="112" fill="#fff" font-family="Arial" font-size="23" font-weight="700">94%</text>
+  <rect x="137" y="66" width="78" height="10" rx="5" fill="#60a5fa"/><rect x="137" y="92" width="58" height="10" rx="5" fill="#2dd4bf"/><rect x="137" y="118" width="66" height="10" rx="5" fill="#fff" opacity=".45"/>
+  <text x="137" y="155" fill="#b9cbe1" font-family="Arial" font-size="11">modeled · tested · documented</text>
+</g>
+</svg>
